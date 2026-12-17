@@ -98,6 +98,7 @@ jobs:
           --configuration Release
           --runtime win-x64
           --self-contained false
+          --output publish
           /p:PublishSingleFile=true
           /p:IncludeNativeLibrariesForSelfExtract=true
           /p:DebugType=embedded
@@ -111,4 +112,4 @@ jobs:
           tag_name: v${{ steps.version.outputs.version }}
           name: v${{ steps.version.outputs.version }}
           generate_release_notes: true
-          files: PhotoRenamer.App/bin/Release/net8.0-windows/win-x64/publish/PhotoRenamer.App.exe
+          files: publish/PhotoRenamer.App.exe
